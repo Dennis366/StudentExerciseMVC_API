@@ -22,9 +22,6 @@ This is an ASP.NET Core MVC application that demonstrates how to consume externa
 ##  How to Run the Project
 
 1. Clone the repository
-
-2.  2. Open the solution file
-  
        
 3. Restore dependencies (Visual Studio does this automatically)
 

@@ -1,0 +1,22 @@
+﻿@model List<StudentExerciseMVC_API.Models.CharacterViewModel>
+
+<h1>Characters</h1>
+<p>This is the index page of the Character Controller.</p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>City</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var character in Model)
+        {
+            <tr>
+                <td>@character.Name</td>
+                <td>@character.City</td>
+            </tr>
+        }
+    </tbody>
+</table> 
